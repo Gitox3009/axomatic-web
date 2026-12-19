@@ -64,13 +64,5 @@ document.addEventListener('DOMContentLoaded', () => {
     revealItems.forEach(item => item.classList.add('visible'));
   }
 
-  const form = document.getElementById('contact-form');
-  const hint = document.getElementById('form-hint');
-  if (form && hint) {
-    form.addEventListener('submit', event => {
-      event.preventDefault();
-      hint.textContent = 'El diseño está listo, pero falta conectar tu endpoint de Formspree para recibir solicitudes. Añade la URL del formulario en la configuración antes de publicarlo.';
-      hint.style.color = '#fbbf24';
-    });
-  }
+  // El formulario usa envío HTML seguro hacia FormSubmit; no requiere JavaScript ni exponer claves.
 });
